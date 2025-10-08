@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Videoclub Microservicios</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<h1>🎬 Videoclub</h1>
+
+<section id="peliculas">
+    <h2>Películas</h2>
+    <div id="lista-peliculas" class="grid"></div>
+</section>
+
+<section id="nueva-pelicula">
+    <h2>➕ Nueva Película</h2>
+    <form id="form-pelicula">
+        <input type="text" id="titulo" placeholder="Título" required>
+        <textarea id="descripcion" placeholder="Descripción"></textarea>
+        <input type="number" id="duracion" placeholder="Duración (min)">
+        <input type="number" id="anyo" placeholder="Año">
+        <input type="number" id="idIdioma" placeholder="ID Idioma">
+        <input type="number" id="idCategoria" placeholder="ID Categoría">
+        <button type="submit">Guardar</button>
+    </form>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
