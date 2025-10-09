@@ -9,20 +9,25 @@ async function cargarPeliculas() {
   const contenedor = document.getElementById("lista-peliculas");
   contenedor.innerHTML = "";
 
-  peliculas.forEach(p => {
-    const div = document.createElement("div");
-    div.classList.add("card");
-    div.innerHTML = `
-      <h3>${p.titulo}</h3>
+
+
+peliculas.forEach(p => {
+  const div = document.createElement("div");
+  div.classList.add("card");
+  div.innerHTML = `
+    <div class="card-content">
+      <h3>${p.titulo} <span style="color: gray; font-size: 0.9em;">(${p.anyoLanzamiento || '-'})</span></h3>
       <p>${p.descripcion || "Sin descripción"}</p>
       <p><b>Duración:</b> ${p.duracion} min</p>
-      <p><b>Año:</b> ${p.anyoLanzamiento || "-"}</p>
-      <p><b>Categoría:</b> ${p.categoria?.nombre || "Sin categoría"}</p>
-      <p><b>Idioma:</b> ${p.idioma?.nombre || "Sin idioma"}</p>
-    `;
-    contenedor.appendChild(div);
-  });
-}
+      <p><b>Categoría:</b> ${p.categoria?.nombre || "Sin categoría"} &nbsp;&nbsp; | &nbsp;&nbsp;
+         <b>Idioma:</b> ${p.idioma?.nombre || "Sin idioma"}</p>
+    </div>
+  `;
+  contenedor.appendChild(div);
+});
+
+
+
 
 // 🔹 Crear nueva película
 document.getElementById("form-pelicula").addEventListener("submit", async (e) => {
