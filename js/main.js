@@ -1,4 +1,5 @@
-const API_URL = "http://localhost:8081/peliculas"; // luego cambiarás a la URL de Render
+const API_URL = "https://videoclub-microservicios-peliculaservice.onrender.com/peliculas";
+
 
 // 🔹 Cargar todas las películas
 async function cargarPeliculas() {
